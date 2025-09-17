@@ -1,0 +1,12 @@
+# Ignore all .txt files
+key.txt
+__pycache__/
+venv/
+*.pyc
+*.env/
+env/
+./*.env
+.env/
+/.Cache/
+.cache/
+tire_simulation/Cache/
